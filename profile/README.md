@@ -4,7 +4,7 @@
 
 # Voidify Development
 
-Official GitHub organization of Voidify.<br>
+Official GitHub organization of Voidify<br>
 <span dir="rtl">گیت‌هاب رسمی ویدیفای</span>
 
 [![Website](https://img.shields.io/badge/website-voidify.ir-22d3ee?style=flat-square)](https://voidify.ir)
